@@ -1,0 +1,2 @@
+# inheritance
+OOPS inheritance concept
